@@ -1,0 +1,1 @@
+# macos_currency_widget
